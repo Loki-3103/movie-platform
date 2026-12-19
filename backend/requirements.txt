@@ -1,6 +1,6 @@
 fastapi
 uvicorn[standard]
-sqlalchemy
+sqlalchemy>=2.0.41,<2.1
 python-dotenv
 pydantic-settings
 email-validator
